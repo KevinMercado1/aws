@@ -1,7 +1,12 @@
-Detén la instancia, enciéndela de nuevo y compara la IP pública. ¿Cambió?
+![Captura de la respuesta de la API](Captura%20de%20la%20respuesta%20de%20la%20API.png)
 
-R: Sí, cambió la IP Pública.
+![Docker PS](Docker-PS.png)
 
-Vuelve a probar tu API con la IP nueva. ¿Responde sola?
+![Security Group](Security%20Group.png)
 
-No, porque me toca cambiar la Ip pública para que pueda redirigirse a la API creada 
+**Detén la instancia, enciéndela de nuevo y compara la IP pública. ¿Cambió?**
+Sí, cambió la IP Pública.
+
+**Vuelve a probar tu API con la IP nueva. ¿Responde sola?**
+
+No, porque me toca cambiar la IP pública para que pueda redirigirse a la API creada.
