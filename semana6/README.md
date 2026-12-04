@@ -20,7 +20,7 @@
 
 ### 3. Conexión y SSL desde la EC2 (`\conninfo`)
 
-![Conexión con SSL desde la EC2](evidencias/Captura%20de%20%5Cconninfo%20desde%20la%20EC2.png)
+![Conexión con SSL desde la EC2](evidencias/conninfo%20desde%20la%20EC2.png)
 
 ### 4. Registro creado desde la API y consultado con `psql`
 
